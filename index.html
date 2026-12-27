@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<title>Cafesito Coffee & Resto</title>
+<meta name="claude:search" content="Website for Cafesito Coffee & Resto, a café and pizza place in Vidyanagar, Anand. Visitors scroll through pizzas, garlic bread and shakes, put dishes on an interactive table, pick an hour and send friends an invite, then find the address and timings. Green café walls, chocolate brown, marble white and yellow, with giant hand-painted style lettering and scroll animation. Café landing page, restaurant template.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pizzas, chilli garlic bread, thick shakes and coffee at Mota Bazar, Vidyanagar, Anand. Open 11:00 AM to 11:00 PM.">
+<meta name="theme-color" content="#9dbb5a">
+<meta property="og:title" content="Cafesito Coffee & Resto, Vidyanagar">
+<meta property="og:description" content="Pizzas, chilli garlic bread and thick shakes. Open 11 to 11 at Mota Bazar.">
+<meta property="og:image" content="images/share.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%239dbb5a'/%3E%3Cpath d='M9 7h14l-2 19H11z' fill='%232e1610'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/shrikhand-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="images/shake.webp" as="image">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Cafesito Coffee & Resto","image":"images/share.jpg","address":{"@type":"PostalAddress","streetAddress":"Shop No. 1/2, Ground Floor, Kamal Elite Building, Vidyanagar, Mota Bazar","addressLocality":"Anand","addressRegion":"Gujarat","postalCode":"388120","addressCountry":"IN"},"openingHours":"Mo-Su 11:00-23:00"}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar" id="bar">
+  <a class="bar-name" href="#top">Cafesito</a>
+  <nav aria-label="Main">
+    <a href="#pizzas">Pizzas</a>
+    <a href="#drinks">Shakes</a>
+    <a href="#table">Menu</a>
+    <a href="#invite">Timings</a>
+  </nav>
+  <a class="btn small" href="#visit">Find us</a>
+  <button class="menu-btn" id="menuOpen" type="button" aria-haspopup="dialog">Menu</button>
+</header>
+
+<dialog class="sheet" id="sheet" aria-label="Site menu">
+  <button class="menu-btn" id="menuClose" type="button">Close</button>
+  <nav aria-label="Mobile">
+    <a href="#pizzas">Pizzas</a>
+    <a href="#garlic">Garlic bread</a>
+    <a href="#drinks">Shakes</a>
+    <a href="#table">Menu</a>
+    <a href="#invite">Timings</a>
+    <a href="#visit">Find us</a>
+  </nav>
+  <p data-status>Open 11:00 AM to 11:00 PM</p>
+</dialog>
+
+<main id="main">
+
+<!-- Opening -->
+<section class="hero" id="top">
+  <div class="hero-table" aria-hidden="true"></div>
+  <h1 aria-label="Cafesito Coffee & Resto">
+    <span class="half a" aria-hidden="true"><i>C</i><i>a</i><i>f</i><i>e</i></span>
+    <span class="half b" aria-hidden="true"><i>s</i><i>i</i><i>t</i><i>o</i></span>
+  </h1>
+  <img class="hero-shake" src="images/shake.webp" width="440" height="1293" alt="Tall chocolate milk shake with whipped cream and chocolate sauce" fetchpriority="high">
+  <div class="hero-foot">
+    <p><strong>Coffee & resto on Mota Bazar, Vidyanagar.</strong><span data-status>Open 11:00 AM to 11:00 PM</span></p>
+    <div class="acts">
+      <a class="btn" href="#table">See the menu</a>
+      <a class="btn line" href="#visit">Find us</a>
+    </div>
+  </div>
+</section>
+
+<!-- What we serve -->
+<section class="offer">
+  <p id="offerText">Shakes <img src="images/shake.webp" width="440" height="1293" alt="" class="tall"> under whipped cream. Garlic bread <img src="images/garlic.webp" width="784" height="483" alt=""> under browned cheese. Three pizzas <img src="images/greek.webp" width="749" height="628" alt=""> that look nothing alike.</p>
+</section>
+
+<!-- Pizzas -->
+<section class="pizzas" id="pizzas" aria-label="Pizzas">
+  <div class="stage">
+    <article class="pz marg">
+      <div class="pz-text"><h2>Pure Margherita</h2>
+      <p>Seven slices of tomato, whole basil leaves and a ring of green sauce over melted cheese.</p></div>
+      <img src="images/margherita.webp" width="1400" height="843" alt="Pure Margherita pizza with sliced tomato, basil and rings of green sauce">
+    </article>
+    <article class="pz greek">
+      <div class="pz-text"><h2>Greek Paradise</h2>
+      <p>Black olives, blistered cherry tomatoes, strips of yellow pepper and plenty of greens.</p></div>
+      <img src="images/greek.webp" width="749" height="628" alt="Greek Paradise pizza with olives, cherry tomatoes, yellow pepper and greens" loading="lazy">
+    </article>
+    <article class="pz chz">
+      <div class="pz-text"><h2>Pure Cheese</h2>
+      <p>The deep one. A tall crust, tomato sauce to the edge and shaved cheese on top.</p></div>
+      <img src="images/cheese.webp" width="1217" height="837" alt="Deep Pure Cheese pizza with tomato sauce, shaved cheese and herbs" loading="lazy">
+    </article>
+  </div>
+</section>
+
+<!-- Garlic bread -->
+<section class="garlic" id="garlic">
+  <div class="garlic-pic"><img src="images/garlic-photo.webp" width="1024" height="1024" alt="Chilli garlic bread cut into pieces on a board with red dip, garlic cloves and green chilli" loading="lazy"></div>
+  <div class="garlic-text">
+    <h2>Chilli Garlic Bread</h2>
+    <p>Cheese browned in spots. Green chilli and herbs scattered over. Red dip on the side.</p>
+    <p>It comes already cut. Pull off a piece and pass the board.</p>
+    <button class="btn light" type="button" data-add="garlic">Put it on my table</button>
+  </div>
+</section>
+
+<!-- Drinks -->
+<section class="drinks" id="drinks" aria-label="Shakes and smoothies">
+  <article class="glass choc">
+    <div><h2>Chocolate Milk Shake</h2>
+    <p>Sauce down the glass, whipped cream on top, then more sauce on that.</p>
+    <button class="btn light" type="button" data-add="shake">Put it on my table</button></div>
+    <img src="images/shake.webp" width="440" height="1293" alt="Chocolate milk shake in a tall glass" loading="lazy">
+  </article>
+  <article class="glass pink">
+    <div><h2>Berry Berry Smoothie</h2>
+    <p>Thick, cold and pink all the way to the bottom.</p>
+    <button class="btn" type="button" data-add="berry">Put it on my table</button></div>
+    <img src="images/berry.webp" width="517" height="1131" alt="Pink berry smoothie in a tall glass with a straw" loading="lazy">
+  </article>
+</section>
+
+<!-- Menu and table -->
+<section class="order" id="table">
+  <div class="order-list">
+    <h2>Fill your table</h2>
+    <p>Add what you like and see how it looks. Show us the list when you come in.</p>
+    <ul id="dishes"></ul>
+    <div class="order-foot">
+      <p id="count" role="status"></p>
+      <div class="acts">
+        <button class="btn" type="button" id="copyOrder">Copy my list</button>
+        <button class="btn line" type="button" id="clearOrder">Clear table</button>
+      </div>
+    </div>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <div class="row back" id="rowBack"></div>
+    <div class="row front" id="rowFront"></div>
+    <p id="emptyTable">Your table is empty.</p>
+  </div>
+</section>
+
+<!-- The room -->
+<section class="room">
+  <div class="room-stage">
+    <img src="images/cafe.webp" width="2200" height="1466" alt="A chocolate milk shake on a white table, with green walls, yellow chairs and plants by the window" loading="lazy">
+    <h2>Take the table by the window.</h2>
+  </div>
+</section>
+
+<!-- Timings and invite -->
+<section class="invite" id="invite">
+  <h2>Open 11 to 11. Pick your hour.</h2>
+  <output class="clock" id="clock" for="hour">5:30 PM</output>
+  <label class="vh" for="hour">Time to meet</label>
+  <input type="range" id="hour" min="660" max="1350" step="30" value="1050">
+  <div class="ends"><span>11:00 AM</span><span>11:00 PM</span></div>
+  <div class="invite-row">
+    <div class="picks">
+      <fieldset><legend>Which day</legend><div class="days" id="days"></div></fieldset>
+      <fieldset><legend>How many of you</legend>
+        <div class="step"><button type="button" id="less" aria-label="One person fewer">&minus;</button><b id="people">4</b><button type="button" id="more" aria-label="One person more">+</button></div>
+      </fieldset>
+    </div>
+    <div class="note">
+      <p id="msg"></p>
+      <div class="acts">
+        <a class="btn yellow" id="wa" href="https://wa.me/" target="_blank" rel="noopener">Send on WhatsApp</a>
+        <button class="btn line pale" type="button" id="copyMsg">Copy the text</button>
+      </div>
+      <small>This invites your friends. It does not reserve a table.</small>
+    </div>
+  </div>
+</section>
+
+<!-- Address -->
+<section class="visit" id="visit">
+  <div class="visit-text">
+    <h2>Find us on Mota Bazar</h2>
+    <address id="address">Shop No. 1/2, Ground Floor,<br>Kamal Elite Building,<br>Vidyanagar, Mota Bazar,<br>Anand – 388120</address>
+    <p><strong>11:00 AM to 11:00 PM</strong><span data-status></span></p>
+    <div class="acts">
+      <a class="btn" id="maps" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cafesito+Coffee+%26+Resto+Mota+Bazar+Vidyanagar+Anand+388120">Open in Google Maps</a>
+      <button class="btn line" type="button" id="copyAddress">Copy address</button>
+    </div>
+  </div>
+  <div class="wheel"><img src="images/greek.webp" width="749" height="628" alt="" loading="lazy"></div>
+</section>
+
+</main>
+
+<footer>
+  <p class="gu" lang="gu">આવો, બેસો.</p>
+  <p class="gu-en">Come in, sit down.</p>
+  <div class="foot-row">
+    <p>Cafesito Coffee & Resto<br>Vidyanagar, Anand</p>
+    <nav aria-label="Footer"><a href="#pizzas">Pizzas</a><a href="#garlic">Garlic bread</a><a href="#drinks">Shakes</a><a href="#table">Menu</a><a href="#invite">Timings</a><a href="#visit">Find us</a></nav>
+    <p>Sample website design</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/motion.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
