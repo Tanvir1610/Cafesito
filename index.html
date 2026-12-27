@@ -2,21 +2,135 @@
 <html lang="en-IN">
 <head>
 <meta charset="utf-8">
-<title>Cafesito Coffee & Resto</title>
-<meta name="claude:search" content="Website for Cafesito Coffee & Resto, a café and pizza place in Vidyanagar, Anand. Visitors scroll through pizzas, garlic bread and shakes, put dishes on an interactive table, pick an hour and send friends an invite, then find the address and timings. Green café walls, chocolate brown, marble white and yellow, with giant hand-painted style lettering and scroll animation. Café landing page, restaurant template.">
+<title>Cafesito Coffee & Resto | Café & Pizza in Vidyanagar, Anand</title>
+<meta name="claude:search" content="Website for Cafesito Coffee & Resto, a café and pizza place in Vidyanagar, Anand. Visitors scroll through pizzas, garlic bread and shakes, put dishes on an interactive table, pick an hour and send friends an invite, then read common questions, the address and timings. Green café walls, chocolate brown, marble white and yellow, with giant hand-painted style lettering and scroll animation. Café landing page, restaurant template.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Pizzas, chilli garlic bread, thick shakes and coffee at Mota Bazar, Vidyanagar, Anand. Open 11:00 AM to 11:00 PM.">
+<meta name="description" content="Pizza, chilli garlic bread and thick shakes at Cafesito, a café on Mota Bazar in Vallabh Vidyanagar, Anand. Open 11 AM to 11 PM. See the menu and find us.">
+<!-- launch:start  (launch.mjs rewrites this block with the real domain and lets search engines in) -->
+<meta name="robots" content="noindex">
+<!-- launch:end -->
 <meta name="theme-color" content="#9dbb5a">
-<meta property="og:title" content="Cafesito Coffee & Resto, Vidyanagar">
-<meta property="og:description" content="Pizzas, chilli garlic bread and thick shakes. Open 11 to 11 at Mota Bazar.">
-<meta property="og:image" content="images/share.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%239dbb5a'/%3E%3Cpath d='M9 7h14l-2 19H11z' fill='%232e1610'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cafesito Coffee & Resto">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Cafesito Coffee & Resto, Vidyanagar, Anand">
+<meta property="og:description" content="Pizza, chilli garlic bread and thick shakes on Mota Bazar. Open 11 AM to 11 PM.">
+<meta property="og:image" content="images/cafesito-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chocolate milk shake on a white table at a green-walled café">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/shrikhand-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="images/shake.webp" as="image">
+<link rel="preload" href="images/chocolate-milk-shake.webp" as="image">
 <link rel="stylesheet" href="css/style.css">
 <script>document.documentElement.classList.add('js')</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Cafesito Coffee & Resto","image":"images/share.jpg","address":{"@type":"PostalAddress","streetAddress":"Shop No. 1/2, Ground Floor, Kamal Elite Building, Vidyanagar, Mota Bazar","addressLocality":"Anand","addressRegion":"Gujarat","postalCode":"388120","addressCountry":"IN"},"openingHours":"Mo-Su 11:00-23:00"}
+<script type="application/ld+json" id="ld">
+{
+ "@context": "https://schema.org",
+ "@type": [
+  "Restaurant",
+  "CafeOrCoffeeShop"
+ ],
+ "@id": "#cafesito",
+ "name": "Cafesito Coffee & Resto",
+ "alternateName": "Cafesito",
+ "description": "Café and pizza place on Mota Bazar in Vallabh Vidyanagar, Anand, serving pizza, chilli garlic bread, shakes and smoothies.",
+ "image": [
+  "images/cafesito-vidyanagar-table.webp",
+  "images/pure-margherita-pizza.webp",
+  "images/chilli-garlic-bread-with-dip.webp"
+ ],
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "Shop No. 1/2, Ground Floor, Kamal Elite Building, Mota Bazar, Vidyanagar",
+  "addressLocality": "Anand",
+  "addressRegion": "Gujarat",
+  "postalCode": "388120",
+  "addressCountry": "IN"
+ },
+ "openingHoursSpecification": {
+  "@type": "OpeningHoursSpecification",
+  "dayOfWeek": [
+   "Monday",
+   "Tuesday",
+   "Wednesday",
+   "Thursday",
+   "Friday",
+   "Saturday",
+   "Sunday"
+  ],
+  "opens": "11:00",
+  "closes": "23:00"
+ },
+ "servesCuisine": [
+  "Pizza",
+  "Coffee"
+ ],
+ "hasMenu": {
+  "@type": "Menu",
+  "name": "Cafesito menu",
+  "hasMenuSection": [
+   {
+    "@type": "MenuSection",
+    "name": "Pizza",
+    "hasMenuItem": [
+     {
+      "@type": "MenuItem",
+      "name": "Pure Margherita",
+      "description": "Sliced tomato, whole basil leaves and a ring of green sauce over melted cheese.",
+      "image": "images/pure-margherita-pizza.webp"
+     },
+     {
+      "@type": "MenuItem",
+      "name": "Greek Paradise",
+      "description": "Black olives, cherry tomatoes, yellow pepper and greens.",
+      "image": "images/greek-paradise-pizza.webp"
+     },
+     {
+      "@type": "MenuItem",
+      "name": "Pure Cheese",
+      "description": "Deep pizza with a tall crust, tomato sauce to the edge and shaved cheese.",
+      "image": "images/pure-cheese-deep-pizza.webp"
+     }
+    ]
+   },
+   {
+    "@type": "MenuSection",
+    "name": "Bread",
+    "hasMenuItem": [
+     {
+      "@type": "MenuItem",
+      "name": "Chilli Garlic Bread",
+      "description": "Browned cheese, green chilli and herbs, with a red dip.",
+      "image": "images/chilli-garlic-bread.webp"
+     }
+    ]
+   },
+   {
+    "@type": "MenuSection",
+    "name": "Shakes and smoothies",
+    "hasMenuItem": [
+     {
+      "@type": "MenuItem",
+      "name": "Chocolate Milk Shake",
+      "description": "Topped with whipped cream and chocolate sauce.",
+      "image": "images/chocolate-milk-shake.webp"
+     },
+     {
+      "@type": "MenuItem",
+      "name": "Berry Berry Smoothie",
+      "description": "Thick, cold and pink all the way down.",
+      "image": "images/berry-smoothie.webp"
+     }
+    ]
+   }
+  ]
+ },
+ "hasMap": "https://www.google.com/maps/search/?api=1&query=Cafesito+Coffee+%26+Resto+Mota+Bazar+Vidyanagar+Anand+388120"
+}
 </script>
 </head>
 <body>
@@ -52,13 +166,13 @@
 <!-- Opening -->
 <section class="hero" id="top">
   <div class="hero-table" aria-hidden="true"></div>
-  <h1 aria-label="Cafesito Coffee & Resto">
-    <span class="half a" aria-hidden="true"><i>C</i><i>a</i><i>f</i><i>e</i></span>
-    <span class="half b" aria-hidden="true"><i>s</i><i>i</i><i>t</i><i>o</i></span>
-  </h1>
-  <img class="hero-shake" src="images/shake.webp" width="440" height="1293" alt="Tall chocolate milk shake with whipped cream and chocolate sauce" fetchpriority="high">
+  <div class="wordmark" aria-hidden="true">
+    <span class="half a"><i>C</i><i>a</i><i>f</i><i>e</i></span>
+    <span class="half b"><i>s</i><i>i</i><i>t</i><i>o</i></span>
+  </div>
+  <img class="hero-shake" src="images/chocolate-milk-shake.webp" width="440" height="1293" alt="Tall chocolate milk shake with whipped cream and chocolate sauce" fetchpriority="high">
   <div class="hero-foot">
-    <p><strong>Coffee & resto on Mota Bazar, Vidyanagar.</strong><span data-status>Open 11:00 AM to 11:00 PM</span></p>
+    <div class="hero-say"><h1>Cafesito Coffee & Resto <span>Café and pizza on Mota Bazar, Vallabh Vidyanagar, Anand</span></h1><p data-status>Open 11:00 AM to 11:00 PM</p></div>
     <div class="acts">
       <a class="btn" href="#table">See the menu</a>
       <a class="btn line" href="#visit">Find us</a>
@@ -68,7 +182,7 @@
 
 <!-- What we serve -->
 <section class="offer">
-  <p id="offerText">Shakes <img src="images/shake.webp" width="440" height="1293" alt="" class="tall"> under whipped cream. Garlic bread <img src="images/garlic.webp" width="784" height="483" alt=""> under browned cheese. Three pizzas <img src="images/greek.webp" width="749" height="628" alt=""> that look nothing alike.</p>
+  <p id="offerText">Shakes <img src="images/chocolate-milk-shake.webp" width="440" height="1293" alt="" class="tall"> under whipped cream. Garlic bread <img src="images/chilli-garlic-bread.webp" width="784" height="483" alt=""> under browned cheese. Three pizzas <img src="images/greek-paradise-pizza.webp" width="749" height="628" alt=""> that look nothing alike.</p>
 </section>
 
 <!-- Pizzas -->
@@ -77,24 +191,24 @@
     <article class="pz marg">
       <div class="pz-text"><h2>Pure Margherita</h2>
       <p>Seven slices of tomato, whole basil leaves and a ring of green sauce over melted cheese.</p></div>
-      <img src="images/margherita.webp" width="1400" height="843" alt="Pure Margherita pizza with sliced tomato, basil and rings of green sauce">
+      <img src="images/pure-margherita-pizza.webp" width="1400" height="843" alt="Pure Margherita pizza with sliced tomato, basil and rings of green sauce">
     </article>
     <article class="pz greek">
       <div class="pz-text"><h2>Greek Paradise</h2>
       <p>Black olives, blistered cherry tomatoes, strips of yellow pepper and plenty of greens.</p></div>
-      <img src="images/greek.webp" width="749" height="628" alt="Greek Paradise pizza with olives, cherry tomatoes, yellow pepper and greens" loading="lazy">
+      <img src="images/greek-paradise-pizza.webp" width="749" height="628" alt="Greek Paradise pizza with olives, cherry tomatoes, yellow pepper and greens" loading="lazy">
     </article>
     <article class="pz chz">
       <div class="pz-text"><h2>Pure Cheese</h2>
       <p>The deep one. A tall crust, tomato sauce to the edge and shaved cheese on top.</p></div>
-      <img src="images/cheese.webp" width="1217" height="837" alt="Deep Pure Cheese pizza with tomato sauce, shaved cheese and herbs" loading="lazy">
+      <img src="images/pure-cheese-deep-pizza.webp" width="1217" height="837" alt="Deep Pure Cheese pizza with tomato sauce, shaved cheese and herbs" loading="lazy">
     </article>
   </div>
 </section>
 
 <!-- Garlic bread -->
 <section class="garlic" id="garlic">
-  <div class="garlic-pic"><img src="images/garlic-photo.webp" width="1024" height="1024" alt="Chilli garlic bread cut into pieces on a board with red dip, garlic cloves and green chilli" loading="lazy"></div>
+  <div class="garlic-pic"><img src="images/chilli-garlic-bread-with-dip.webp" width="1024" height="1024" alt="Chilli garlic bread cut into pieces on a board with red dip, garlic cloves and green chilli" loading="lazy"></div>
   <div class="garlic-text">
     <h2>Chilli Garlic Bread</h2>
     <p>Cheese browned in spots. Green chilli and herbs scattered over. Red dip on the side.</p>
@@ -109,22 +223,29 @@
     <div><h2>Chocolate Milk Shake</h2>
     <p>Sauce down the glass, whipped cream on top, then more sauce on that.</p>
     <button class="btn light" type="button" data-add="shake">Put it on my table</button></div>
-    <img src="images/shake.webp" width="440" height="1293" alt="Chocolate milk shake in a tall glass" loading="lazy">
+    <img src="images/chocolate-milk-shake.webp" width="440" height="1293" alt="Chocolate milk shake in a tall glass" loading="lazy">
   </article>
   <article class="glass pink">
     <div><h2>Berry Berry Smoothie</h2>
     <p>Thick, cold and pink all the way to the bottom.</p>
     <button class="btn" type="button" data-add="berry">Put it on my table</button></div>
-    <img src="images/berry.webp" width="517" height="1131" alt="Pink berry smoothie in a tall glass with a straw" loading="lazy">
+    <img src="images/berry-smoothie.webp" width="517" height="1131" alt="Pink berry smoothie in a tall glass with a straw" loading="lazy">
   </article>
 </section>
 
 <!-- Menu and table -->
 <section class="order" id="table">
   <div class="order-list">
-    <h2>Fill your table</h2>
+    <h2>Fill your table from the menu</h2>
     <p>Add what you like and see how it looks. Show us the list when you come in.</p>
-    <ul id="dishes"></ul>
+    <ul id="dishes">
+      <li data-dish="margherita"><div><h3>Pure Margherita</h3><p><span class="kind">Pizza</span>. Tomato, basil and green sauce</p></div></li>
+      <li data-dish="greek"><div><h3>Greek Paradise</h3><p><span class="kind">Pizza</span>. Olives, cherry tomatoes, yellow pepper and greens</p></div></li>
+      <li data-dish="cheese"><div><h3>Pure Cheese</h3><p><span class="kind">Deep pizza</span>. Tomato sauce and shaved cheese</p></div></li>
+      <li data-dish="garlic"><div><h3>Chilli Garlic Bread</h3><p><span class="kind">Bread</span>. Browned cheese, green chilli and red dip</p></div></li>
+      <li data-dish="shake"><div><h3>Chocolate Milk Shake</h3><p><span class="kind">Shake</span>. Whipped cream and chocolate sauce</p></div></li>
+      <li data-dish="berry"><div><h3>Berry Berry Smoothie</h3><p><span class="kind">Smoothie</span>. Thick, cold and pink</p></div></li>
+    </ul>
     <div class="order-foot">
       <p id="count" role="status"></p>
       <div class="acts">
@@ -143,7 +264,7 @@
 <!-- The room -->
 <section class="room">
   <div class="room-stage">
-    <img src="images/cafe.webp" width="2200" height="1466" alt="A chocolate milk shake on a white table, with green walls, yellow chairs and plants by the window" loading="lazy">
+    <img src="images/cafesito-vidyanagar-table.webp" width="2200" height="1466" alt="A chocolate milk shake on a white table, with green walls, yellow chairs and plants by the window" loading="lazy">
     <h2>Take the table by the window.</h2>
   </div>
 </section>
@@ -173,18 +294,35 @@
   </div>
 </section>
 
+<!-- Questions: plain answers for visitors, search engines and AI assistants -->
+<section class="faq" id="questions">
+  <h2>Before you come</h2>
+  <div>
+    <h3>Where is Cafesito in Vidyanagar?</h3>
+    <p>Cafesito Coffee & Resto is at Shop No. 1/2, Ground Floor, Kamal Elite Building, Mota Bazar, Vallabh Vidyanagar (V.V. Nagar), Anand 388120.</p>
+    <h3>What are the timings?</h3>
+    <p>Cafesito opens at 11:00 AM and closes at 11:00 PM.</p>
+    <h3>Which pizzas can I get?</h3>
+    <p>This page shows three: <a href="#pizzas">Pure Margherita, Greek Paradise and Pure Cheese</a>. Pure Cheese is the deep one with a tall crust.</p>
+    <h3>What goes with the pizza?</h3>
+    <p><a href="#garlic">Chilli Garlic Bread</a> to share, and a <a href="#drinks">Chocolate Milk Shake or Berry Berry Smoothie</a> to drink.</p>
+    <h3>Can I book a table on this website?</h3>
+    <p>No. You can pick a time and <a href="#invite">send your friends an invite</a>, but it does not reserve a table.</p>
+  </div>
+</section>
+
 <!-- Address -->
 <section class="visit" id="visit">
   <div class="visit-text">
     <h2>Find us on Mota Bazar</h2>
     <address id="address">Shop No. 1/2, Ground Floor,<br>Kamal Elite Building,<br>Vidyanagar, Mota Bazar,<br>Anand – 388120</address>
-    <p><strong>11:00 AM to 11:00 PM</strong><span data-status></span></p>
+    <p><strong>11:00 AM to 11:00 PM</strong><span data-status></span><!-- phone:start --><!-- phone:end --></p>
     <div class="acts">
       <a class="btn" id="maps" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cafesito+Coffee+%26+Resto+Mota+Bazar+Vidyanagar+Anand+388120">Open in Google Maps</a>
       <button class="btn line" type="button" id="copyAddress">Copy address</button>
     </div>
   </div>
-  <div class="wheel"><img src="images/greek.webp" width="749" height="628" alt="" loading="lazy"></div>
+  <div class="wheel"><img src="images/greek-paradise-pizza.webp" width="749" height="628" alt="" loading="lazy"></div>
 </section>
 
 </main>
@@ -194,15 +332,15 @@
   <p class="gu-en">Come in, sit down.</p>
   <div class="foot-row">
     <p>Cafesito Coffee & Resto<br>Vidyanagar, Anand</p>
-    <nav aria-label="Footer"><a href="#pizzas">Pizzas</a><a href="#garlic">Garlic bread</a><a href="#drinks">Shakes</a><a href="#table">Menu</a><a href="#invite">Timings</a><a href="#visit">Find us</a></nav>
+    <nav aria-label="Footer"><a href="#pizzas">Pizzas</a><a href="#garlic">Garlic bread</a><a href="#drinks">Shakes</a><a href="#table">Menu</a><a href="#invite">Timings</a><a href="#questions">Questions</a><a href="#visit">Find us</a></nav>
     <p>Sample website design</p>
   </div>
 </footer>
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="js/motion.js"></script>
-<script src="js/config.js"></script>
-<script src="js/app.js"></script>
+<script src="js/motion.js" defer></script>
+<script src="js/config.js" defer></script>
+<script src="js/app.js" defer></script>
 </body>
 </html>

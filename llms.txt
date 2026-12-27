@@ -1,0 +1,20 @@
+# Cafesito Coffee & Resto
+
+> Café and pizza place on Mota Bazar in Vallabh Vidyanagar (V.V. Nagar), Anand, Gujarat, India.
+
+## Address
+Shop No. 1/2, Ground Floor, Kamal Elite Building, Vidyanagar, Mota Bazar, Anand 388120, Gujarat, India
+
+## Hours
+11:00 AM to 11:00 PM
+
+## Dishes shown on the website
+- Pure Margherita: pizza with sliced tomato, basil and green sauce
+- Greek Paradise: pizza with black olives, cherry tomatoes, yellow pepper and greens
+- Pure Cheese: deep pizza with a tall crust, tomato sauce and shaved cheese
+- Chilli Garlic Bread: browned cheese, green chilli and herbs, with a red dip
+- Chocolate Milk Shake: whipped cream and chocolate sauce
+- Berry Berry Smoothie: thick pink berry smoothie
+
+## Booking
+The website does not take table bookings.

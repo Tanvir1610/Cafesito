@@ -1,0 +1,4 @@
+# Search engines and AI assistants may read this site.
+# To keep a crawler out, give it a block of its own with "Disallow: /".
+User-agent: *
+Allow: /

@@ -53,15 +53,20 @@ const qty = Object.fromEntries(SITE.dishes.map(d => [d.id, d.start]));
 const MAX = 4;
 const list = $('#dishes');
 for (const d of SITE.dishes) {
-  const li = document.createElement('li');
-  li.innerHTML = '<div><b></b><span></span></div><div class="step"><button type="button">−</button><b></b><button type="button">+</button></div>';
-  $('div b', li).textContent = d.name;
-  $('span', li).textContent = d.kind + (d.price == null ? '' : `, ₹${d.price}`);
+  // The dish names are written in index.html so search engines can read them without this script
+  let li = $(`[data-dish="${d.id}"]`, list);
+  if (!li) {
+    li = document.createElement('li');
+    li.innerHTML = '<div><h3></h3><p><span class="kind"></span></p></div>';
+    $('h3', li).textContent = d.name; $('.kind', li).textContent = d.kind;
+    list.append(li);
+  }
+  if (d.price != null) $('p', li).append(`. ₹${d.price}`);
+  li.insertAdjacentHTML('beforeend', '<div class="step"><button type="button">−</button><b></b><button type="button">+</button></div>');
   const [minus, plus] = $$('button', li);
   minus.ariaLabel = `Remove one ${d.name}`; plus.ariaLabel = `Add one ${d.name}`;
   minus.onclick = () => change(d.id, -1); plus.onclick = () => change(d.id, 1);
   d.row = { minus, plus, n: $('.step b', li) };
-  list.append(li);
 }
 const fit = spot => {
   const boost = spot === 'back' ? .92 : 1.3, row = $(spot === 'back' ? '#rowBack' : '#rowFront'), imgs = $$('img:not(.leaving)', row);
@@ -194,7 +199,7 @@ if (!calm) {
   scroll(animate('.wheel', { rotate: [-70, 50] }, { ease: 'linear' }), { target: $('.visit'), offset: ['start end', 'end start'] });
 
   // Headings and text arrive once
-  $$('.garlic-text,.order-list,.invite h2,.visit-text,.gu,.gu-en').forEach(e => {
+  $$('.garlic-text,.order-list,.invite h2,.faq>div,.visit-text,.gu,.gu-en').forEach(e => {
     if (e.getBoundingClientRect().top < innerHeight) return;
     e.style.opacity = 0;
     inView(e, () => { animate(e, { opacity: [0, 1], y: [44, 0] }, { type: 'spring', bounce: 0, duration: .9 }); }, { amount: .12 });
