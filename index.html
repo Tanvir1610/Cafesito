@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Cafesito Coffee & Resto | Café & Pizza in Vidyanagar, Anand</title>
-<meta name="claude:search" content="Website for Cafesito Coffee & Resto, a café and pizza place in Vidyanagar, Anand. Visitors scroll through pizzas, garlic bread and shakes, put dishes on an interactive table, pick an hour and send friends an invite, then read common questions, the address and timings. Green café walls, chocolate brown, marble white and yellow, with giant hand-painted style lettering and scroll animation. Café landing page, restaurant template.">
+<meta name="claude:search" content="Website for Cafesito Coffee & Resto, a café and pizza place in Vidyanagar, Anand. Visitors scroll through pizzas, garlic bread and shakes, put dishes on an interactive table, pick an hour and request a table on WhatsApp, then read common questions, the address and timings. Green café walls, chocolate brown, marble white and yellow, with giant hand-painted style lettering and scroll animation. Café landing page, restaurant template.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Pizza, chilli garlic bread and thick shakes at Cafesito, a café on Mota Bazar in Vallabh Vidyanagar, Anand. Open 11 AM to 11 PM. See the menu and find us.">
 <!-- launch:start  (launch.mjs rewrites this block with the real domain and lets search engines in) -->
@@ -65,6 +65,7 @@
   "opens": "11:00",
   "closes": "23:00"
  },
+ "acceptsReservations": true,
  "servesCuisine": [
   "Pizza",
   "Coffee"
@@ -142,7 +143,7 @@
     <a href="#pizzas">Pizzas</a>
     <a href="#drinks">Shakes</a>
     <a href="#table">Menu</a>
-    <a href="#invite">Timings</a>
+    <a href="#book">Timings</a>
   </nav>
   <a class="btn small" href="#visit">Find us</a>
   <button class="menu-btn" id="menuOpen" type="button" aria-haspopup="dialog">Menu</button>
@@ -155,7 +156,7 @@
     <a href="#garlic">Garlic bread</a>
     <a href="#drinks">Shakes</a>
     <a href="#table">Menu</a>
-    <a href="#invite">Timings</a>
+    <a href="#book">Timings</a>
     <a href="#visit">Find us</a>
   </nav>
   <p data-status>Open 11:00 AM to 11:00 PM</p>
@@ -269,11 +270,11 @@
   </div>
 </section>
 
-<!-- Timings and invite -->
-<section class="invite" id="invite">
+<!-- Timings and table request -->
+<section class="invite" id="book">
   <h2>Open 11 to 11. Pick your hour.</h2>
   <output class="clock" id="clock" for="hour">5:30 PM</output>
-  <label class="vh" for="hour">Time to meet</label>
+  <label class="vh" for="hour">Time for your table</label>
   <input type="range" id="hour" min="660" max="1350" step="30" value="1050">
   <div class="ends"><span>11:00 AM</span><span>11:00 PM</span></div>
   <div class="invite-row">
@@ -286,10 +287,10 @@
     <div class="note">
       <p id="msg"></p>
       <div class="acts">
-        <a class="btn yellow" id="wa" href="https://wa.me/" target="_blank" rel="noopener">Send on WhatsApp</a>
+        <a class="btn yellow" id="wa" href="https://wa.me/919265804277" target="_blank" rel="noopener">Request a table on WhatsApp</a>
         <button class="btn line pale" type="button" id="copyMsg">Copy the text</button>
       </div>
-      <small>This invites your friends. It does not reserve a table.</small>
+      <small>Cafesito will confirm your table on WhatsApp.</small>
     </div>
   </div>
 </section>
@@ -307,7 +308,7 @@
     <h3>What goes with the pizza?</h3>
     <p><a href="#garlic">Chilli Garlic Bread</a> to share, and a <a href="#drinks">Chocolate Milk Shake or Berry Berry Smoothie</a> to drink.</p>
     <h3>Can I book a table on this website?</h3>
-    <p>No. You can pick a time and <a href="#invite">send your friends an invite</a>, but it does not reserve a table.</p>
+    <p>Yes, you can request one. <a href="#book">Pick your day, time and number of people</a>, then send the request on WhatsApp. Cafesito will confirm your table on WhatsApp.</p>
   </div>
 </section>
 
@@ -332,7 +333,7 @@
   <p class="gu-en">Come in, sit down.</p>
   <div class="foot-row">
     <p>Cafesito Coffee & Resto<br>Vidyanagar, Anand</p>
-    <nav aria-label="Footer"><a href="#pizzas">Pizzas</a><a href="#garlic">Garlic bread</a><a href="#drinks">Shakes</a><a href="#table">Menu</a><a href="#invite">Timings</a><a href="#questions">Questions</a><a href="#visit">Find us</a></nav>
+    <nav aria-label="Footer"><a href="#pizzas">Pizzas</a><a href="#garlic">Garlic bread</a><a href="#drinks">Shakes</a><a href="#table">Menu</a><a href="#book">Timings</a><a href="#questions">Questions</a><a href="#visit">Find us</a></nav>
     <p>Sample website design</p>
   </div>
 </footer>

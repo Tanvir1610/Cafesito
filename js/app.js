@@ -101,23 +101,25 @@ $$('[data-add]').forEach(b => b.onclick = () => {
   toast(change(d.id, 1) ? `${d.name} is on your table` : `You already have ${MAX}`);
 });
 
-/* ---------- Pick an hour, invite friends ---------- */
+/* ---------- Pick an hour, request a table on WhatsApp ---------- */
 const hour = $('#hour'), first = SITE.opens * 60, lastSlot = SITE.closes * 60 - 30;
 hour.min = first; hour.max = lastSlot;
 const nextSlot = () => Math.max(first, Math.ceil((minutesNow() + 1) / 30) * 30);
 const dayName = i => i === 0 ? 'Today' : i === 1 ? 'Tomorrow' : new Intl.DateTimeFormat('en-IN', { timeZone: SITE.timeZone, weekday: 'long' }).format(new Date(Date.now() + i * 864e5));
+// The message carries the real date, so "tomorrow" is never misread
+const fullDay = i => new Intl.DateTimeFormat('en-IN', { timeZone: SITE.timeZone, weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(Date.now() + i * 864e5));
 let day = nextSlot() <= 1050 ? 0 : 1, people = 4, message = '';
 const drawInvite = () => {
   // Times already gone today cannot be picked
   if (day === 0 && +hour.value < nextSlot()) hour.value = nextSlot();
-  const t = clockText(+hour.value), d = dayName(day), when = day < 2 ? d.toLowerCase() : `on ${d}`;
+  const t = clockText(+hour.value);
   $('#clock').textContent = t; hour.setAttribute('aria-valuetext', t);
   hour.style.setProperty('--fill', `${(hour.value - first) / (lastSlot - first) * 100}%`);
-  $('#people').textContent = people; $('#less').disabled = people <= 2; $('#more').disabled = people >= 12;
+  $('#people').textContent = people; $('#less').disabled = people <= 1; $('#more').disabled = people >= 12;
   $$('#days button').forEach((b, i) => b.setAttribute('aria-pressed', i === day));
-  message = `${SITE.shortName} ${when} at ${t}? That makes ${people} of us. ${SITE.addressLine}`;
+  message = `Hello ${SITE.shortName}, I'd like to book a table for ${people} ${people === 1 ? 'person' : 'people'} on ${fullDay(day)} at ${t}.`;
   $('#msg').textContent = message;
-  $('#wa').href = 'https://wa.me/?text=' + encodeURIComponent(message);
+  $('#wa').href = `https://wa.me/${SITE.whatsapp}?text=` + encodeURIComponent(message);
 };
 for (let i = 0; i < 5; i++) {
   const b = document.createElement('button'); b.type = 'button'; b.textContent = dayName(i);
@@ -125,9 +127,9 @@ for (let i = 0; i < 5; i++) {
   b.onclick = () => { day = i; drawInvite(); }; $('#days').append(b);
 }
 hour.oninput = drawInvite;
-$('#less').onclick = () => { people = Math.max(2, people - 1); drawInvite(); };
+$('#less').onclick = () => { people = Math.max(1, people - 1); drawInvite(); };
 $('#more').onclick = () => { people = Math.min(12, people + 1); drawInvite(); };
-$('#copyMsg').onclick = () => copy(message, 'Invite copied');
+$('#copyMsg').onclick = () => copy(message, 'Request copied');
 $('#copyAddress').onclick = () => copy(`${SITE.name}, ${SITE.addressLine}`, 'Address copied');
 drawInvite();
 

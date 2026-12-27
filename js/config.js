@@ -5,6 +5,7 @@ const SITE = {
   shortName: 'Cafesito',
   addressLine: 'Shop No. 1/2, Ground Floor, Kamal Elite Building, Vidyanagar, Mota Bazar, Anand – 388120',
   timeZone: 'Asia/Kolkata',
+  whatsapp: '919265804277', // table requests go here: country code and number, digits only
   opens: 11,   // 24-hour clock
   closes: 23,
   // price: put a number (for example 180) and it shows as ₹180. null hides it.
